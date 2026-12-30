@@ -989,6 +989,9 @@ site_menu:
   - category: Knowledge base / Deployment issues / App is not loading when running remotely
     url: /knowledge-base/deploy/remote-start
     visible: false
+  - category: Knowledge base / Deployment issues / How do I share an app running on my computer with someone outside my network?
+    url: /knowledge-base/deploy/share-local-app-outside-network
+    visible: false
   - category: Knowledge base / Deployment issues / Argh. This app has gone over its resource limits
     url: /knowledge-base/deploy/resource-limits
     visible: false

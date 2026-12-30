@@ -12,6 +12,7 @@ description: Explore common deployment problems and solutions.
 - [Does Streamlit support the WSGI Protocol? (aka Can I deploy Streamlit with gunicorn?)](/knowledge-base/deploy/does-streamlit-support-wsgi-protocol)
 - [Argh. This app has gone over its resource limits.](/knowledge-base/deploy/resource-limits)
 - [App is not loading when running remotely](/knowledge-base/deploy/remote-start)
+- [How do I share an app running on my computer with someone outside my network?](/knowledge-base/deploy/share-local-app-outside-network)
 - [Authentication without SSO](/develop/concepts/connections/authentication)
 - [How do I increase the upload limit of `st.file_uploader` on Streamlit Community Cloud?](/knowledge-base/deploy/increase-file-uploader-limit-streamlit-cloud)
 - [Huh. This is isn't supposed to happen message after trying to log in](/knowledge-base/deploy/huh-this-isnt-supposed-to-happen-message-after-trying-to-log-in)
